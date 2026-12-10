@@ -1,0 +1,6 @@
+Lab 07 — Form & Input Validation (Results)
+Task 01: Empty required fields invalid ('Please fill out this field.'), success modal blocked [PASS]
+Task 02: Typed 'abcdefghij' retained (strict filter FAIL); submission rejected (PASS); '0300123456' valid [FILTER FAIL]
+Task 03: Local password confirmation form rejected mismatch and accepted matching passwords [PASS]
+Exercise 01: Observed invalid required field border color: rgb(220, 53, 69) [PASS]
+Exercise 02: 4 invalid emails rejected ('Please match the requested format.'); test@example.com valid [PASS]

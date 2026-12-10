@@ -1,0 +1,7 @@
+Lab 04 — JavaScript Alerts, Confirm & Prompt Dialogs (Results)
+Task 01: Simple alert accepted; Confirm Ok & Cancel verified; Prompt text verified [PASS]
+Task 02: Confirm dismissed -> 'You selected Cancel' [PASS]
+Task 03: Prompt name entered -> 'You entered Student Name' [PASS]
+Exercise 01: Alert text 'You clicked a button' accepted [PASS]
+Exercise 02: Confirm text 'Do you confirm action?' -> 'You selected Cancel' [PASS]
+Exercise 03: Prompt response verified [PASS]

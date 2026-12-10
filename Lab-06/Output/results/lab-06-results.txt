@@ -1,0 +1,7 @@
+Lab 06 — Screenshots & Failure Evidence (Results)
+Task 01: Captured 3 distinct pages (Home, Python, Selenium) [PASS]
+Task 02: Captured header.main-header element screenshot [PASS]
+Task 03: Ran 3 tests -> 1 pass, 1 intentional AssertionError, 1 intentional RuntimeError (Exit 1) [EXPECTED FAIL]
+Exercise 01: Saved browser screenshot (155,012 base64 chars, 116,258 PNG bytes) [PASS]
+Exercise 02: Captured element screenshot of LOCAL DEMO mark [PASS]
+Exercise 03: AssertionError: "Google" not in "Lab Practice - Search" (Exit 1) [FAIL]

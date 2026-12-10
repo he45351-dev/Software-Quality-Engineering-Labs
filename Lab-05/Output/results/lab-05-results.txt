@@ -1,0 +1,5 @@
+Lab 05 — Implicit & Explicit Waits (Results)
+Task 01: Clicked enableAfter, visibleAfter, colorChange (rgba(220, 53, 69, 1)) [PASS]
+Task 02: DOM presence lookup times: Implicit 5.038s | Explicit 5.143s [PASS]
+Exercise 01: Implicit wait located 'Will enable 5 seconds' [PASS]
+Exercise 02: Explicit wait clicked button; visible 'Color Change' [PASS]

@@ -1,0 +1,16 @@
+Lab 02 — Exploratory Testing, Defect Classification & Bug Reports (Results)
+Task 01: Logged in as problem_user (Roll: CSC-23F-092); Products page & 9 image assets verified [PASS]
+Task 02 & 03: 12 observations recorded -> 9 defects classified (5 Major, 4 Minor), 3 non-defects.
+Task 04: Formal Defect Reports (BUG_001 to BUG_009):
+- BUG_001 | Repeated login delay for performance_glitch_user (5.098s vs 0.080s) | Minor | Medium
+- BUG_002 | All product images show same unrelated dog picture (sl-404) | Major | Medium
+- BUG_003 | Reverse alphabetical sorting leaves product list unchanged | Minor | Medium
+- BUG_004 | Ascending price sorting leaves product list unchanged (Dup of BUG_003) | Minor | Medium
+- BUG_005 | Descending price sorting leaves product list unchanged (Dup of BUG_003) | Minor | Medium
+- BUG_006 | Bolt T-Shirt Add to cart does not add item | Major | High
+- BUG_007 | Backpack Remove on Products does not remove item | Major | High
+- BUG_008 | Backpack title opens Fleece Jacket details (?id=5) | Major | High
+- BUG_009 | Last Name input overwrites First Name and blocks checkout | Major | High
+
+Exercise 01 (Lifecycle): 9 total rows, 5 Major/Critical (55.56%), 7 Open after deduplication.
+Exercise 02 (Checkout Challenge): CHK_01 Pass, CHK_02 Needs Spec, CHK_03 Needs Spec, CHK_04 Needs Spec, CHK_05 Pass ($39.98 + $3.20 = $43.18), CHK_06 Pass.

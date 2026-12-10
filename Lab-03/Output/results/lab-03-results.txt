@@ -1,0 +1,7 @@
+Lab 03 — Interacting with Form Elements (Results)
+Task 01: Submitted 'Software Quality Engineering' -> Local Search Demo loaded [PASS]
+Task 02: hobbies-checkbox-1 (False -> True), gender-radio-1 selected [PASS]
+Task 03: Verified First Name, Last Name, Email, Mobile (0123456789), Gender [PASS]
+Task 04: Checkbox state transitions: False -> True -> False [PASS]
+Task 05: Radio group switch: gender-radio-1 -> gender-radio-2 (deselects previous) [PASS]
+Task 06: Dropdown selected Blue (text), Green (index 2), Red (value 'red') [PASS]

@@ -1,0 +1,7 @@
+Lab 01 — Basic Navigation & Page Information (Results)
+Task 01: Title: Search -> Home | Back: Search | Forward: Home | Refresh: Home [PASS]
+Task 02: Current URL: .../python.html | Page Title: Lab Practice - Python [PASS]
+Task 03: Visited Home, Python, Selenium | Back once: Python | Back twice: Home | Forward: Python [PASS]
+Task 04: Opened 3 pages | Back twice: Home | Forward: Python [PASS]
+Task 05: Before/After refresh: Lab Practice - Home | Title remained same: True [PASS]
+Task 06: Home -> Python -> Back (Home) -> Forward (Python) -> Refresh (Python) [PASS]
